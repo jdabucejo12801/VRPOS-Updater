@@ -22,7 +22,7 @@ class PayloadController extends Controller
      *     "table": "Transaction_Items",
      *     "primaryKey": ["Transaction_ID", "POS_ID", "Branch_ID"], // or "A,B,C"
      *     "payload": [ { ...row... }, { ...row... } ]
-     *   }
+     *   sds}
      */
     public function handleRelay(Request $request): JsonResponse
     {
